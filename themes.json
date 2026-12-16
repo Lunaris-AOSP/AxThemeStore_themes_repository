@@ -2246,7 +2246,7 @@
             "android.theme.customization.battery_style"
           ],
           "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/BatteryStyleiOS16Overlay.apk",
-          "fileSize": 12638,
+          "fileSize": 12634,
           "enabled": true
         }
       ]
@@ -2276,7 +2276,7 @@
             "android.theme.customization.battery_style"
           ],
           "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/BatteryStyleOneUI7Overlay.apk",
-          "fileSize": 12638,
+          "fileSize": 12634,
           "enabled": true
         }
       ]
@@ -2334,7 +2334,7 @@
             "android.theme.customization.battery_style"
           ],
           "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/BatteryStyleSmileyOverlay.apk",
-          "fileSize": 12638,
+          "fileSize": 12634,
           "enabled": true
         }
       ]
