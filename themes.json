@@ -2184,7 +2184,7 @@
             "android.theme.customization.charging_animation"
           ],
           "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/NothingChargingAnimationOverlay.apk",
-          "fileSize": 8542,
+          "fileSize": 954385,
           "enabled": true
         }
       ]
@@ -2213,7 +2213,7 @@
             "android.theme.customization.charging_animation"
           ],
           "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/MotoChargingAnimationOverlay.apk",
-          "fileSize": 4840138,
+          "fileSize": 3496250,
           "enabled": true
         }
       ]
