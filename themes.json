@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "lastUpdated": "2026-04-06T12:33:14Z",
+  "lastUpdated": "2026-12-20T11:46:26Z",
   "repository": {
     "name": "AxThemeStore Official Repository",
     "description": "Official theme repository for AxionAOSP Theme Store",
@@ -35,6 +35,20 @@
       "description": "Battery icon style themes",
       "targetPackage": "com.android.systemui",
       "icon": "battery_full"
+    },
+    {
+      "id": "udfps_icon",
+      "name": "UDFPS Icon",
+      "description": "Under-display fingerprint icon",
+      "targetPackage": "com.android.systemui",
+      "icon": "fingerprint"
+    },
+    {
+      "id": "udfps_animation",
+      "name": "UDFPS Animation",
+      "description": "Under-display fingerprint animation",
+      "targetPackage": "com.android.systemui",
+      "icon": "fingerprint"
     }
   ],
   "categories": [
@@ -67,6 +81,18 @@
       "name": "Battery Style",
       "description": "Battery icon style themes",
       "icon": "battery_full"
+    },
+    {
+      "id": "udfps_icon",
+      "name": "UDFPS Icons",
+      "description": "Fingerprint icon styles",
+      "icon": "fingerprint"
+    },
+    {
+      "id": "udfps_animation",
+      "name": "UDFPS Animations",
+      "description": "Fingerprint animation styles",
+      "icon": "fingerprint"
     }
   ],
   "themes": [
@@ -2335,6 +2361,4129 @@
           ],
           "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/BatteryStyleSmileyOverlay.apk",
           "fileSize": 12634,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_anya",
+      "name": "Anya",
+      "description": "Anya under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconAnyaPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.anya",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconAnyaOverlay.apk",
+          "fileSize": 29092,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_arcreactor",
+      "name": "Arc reactor",
+      "description": "Arc reactor under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconArcReactorPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.arcreactor",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconArcReactorOverlay.apk",
+          "fileSize": 115108,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_batmanflat",
+      "name": "Batman flat",
+      "description": "Batman flat under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconBatmanFlatPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.batmanflat",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconBatmanFlatOverlay.apk",
+          "fileSize": 16804,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_batman",
+      "name": "Batman",
+      "description": "Batman under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconBatmanPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.batman",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconBatmanOverlay.apk",
+          "fileSize": 24996,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_captainamericagray",
+      "name": "Captain America gray",
+      "description": "Captain America gray under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconCaptainAmericaGrayPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.captainamericagray",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconCaptainAmericaGrayOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_captainamerica",
+      "name": "Captain America",
+      "description": "Captain America under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconCaptainAmericaPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.captainamerica",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconCaptainAmericaOverlay.apk",
+          "fileSize": 33188,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_crdroid",
+      "name": "crDroid",
+      "description": "crDroid under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "1.0",
+      "versionCode": 1,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconCrDroidPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.crdroid",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconCrDroidOverlay.apk",
+          "fileSize": 29101,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_disc",
+      "name": "Disc",
+      "description": "Disc under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconDiscPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.disc",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconDiscOverlay.apk",
+          "fileSize": 16804,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_dragondark",
+      "name": "Dragon dark",
+      "description": "Dragon dark under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconDragonDarkPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.dragondark",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconDragonDarkOverlay.apk",
+          "fileSize": 29092,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_dragonlight",
+      "name": "Dragon light",
+      "description": "Dragon light under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconDragonLightPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.dragonlight",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconDragonLightOverlay.apk",
+          "fileSize": 16804,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_eclipse",
+      "name": "Eclipse",
+      "description": "Eclipse under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "minSdk": 31,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconEclipsePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.eclipse",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconEclipseOverlay.apk",
+          "fileSize": 24995,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_fireandice",
+      "name": "Fire and ice",
+      "description": "Fire and ice under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconFireAndIcePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.fireandice",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconFireAndIceOverlay.apk",
+          "fileSize": 127396,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinalbedo",
+      "name": "Albedo",
+      "description": "Albedo under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinAlbedoPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinalbedo",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinAlbedoOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinamber",
+      "name": "Amber",
+      "description": "Amber under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinAmberPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinamber",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinAmberOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinayaka",
+      "name": "Ayaka",
+      "description": "Ayaka under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinAyakaPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinayaka",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinAyakaOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinbarbara",
+      "name": "Barbara",
+      "description": "Barbara under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinBarbaraPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinbarbara",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinBarbaraOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinbennett",
+      "name": "Bennett",
+      "description": "Bennett under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinBennettPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinbennett",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinBennettOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshincollei",
+      "name": "Collei",
+      "description": "Collei under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinColleiPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshincollei",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinColleiOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshincyno",
+      "name": "Cyno",
+      "description": "Cyno under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinCynoPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshincyno",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinCynoOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshindiluc",
+      "name": "Diluc",
+      "description": "Diluc under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinDilucPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshindiluc",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinDilucOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshineula",
+      "name": "Eula",
+      "description": "Eula under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinEulaPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshineula",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinEulaOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinfischl",
+      "name": "Fischl",
+      "description": "Fischl under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinFischlPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinfischl",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinFischlOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinganyu",
+      "name": "Ganyu",
+      "description": "Ganyu under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinGanyuPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinganyu",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinGanyuOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinjean",
+      "name": "Jean",
+      "description": "Jean under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinJeanPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinjean",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinJeanOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinkeqing",
+      "name": "Keqing",
+      "description": "Keqing under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinKeqingPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinkeqing",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinKeqingOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinklee",
+      "name": "Klee",
+      "description": "Klee under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinKleePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinklee",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinKleeOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinmona",
+      "name": "Mona",
+      "description": "Mona under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinMonaPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinmona",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinMonaOverlay.apk",
+          "fileSize": 24996,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinnoelle",
+      "name": "Noelle",
+      "description": "Noelle under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinNoellePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinnoelle",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinNoelleOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinpyro",
+      "name": "Pyro emblem",
+      "description": "Pyro emblem under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinPyroPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinpyro",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinPyroOverlay.apk",
+          "fileSize": 16804,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinsucrose",
+      "name": "Sucrose",
+      "description": "Sucrose under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinSucrosePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinsucrose",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinSucroseOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinxiao",
+      "name": "Xiao",
+      "description": "Xiao under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinXiaoPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinxiao",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinXiaoOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_genshinyoimiya",
+      "name": "Yoimiya",
+      "description": "Yoimiya under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGenshinYoimiyaPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.genshinyoimiya",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGenshinYoimiyaOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_geometric",
+      "name": "Geometric",
+      "description": "Geometric under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconGeometricPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.geometric",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconGeometricOverlay.apk",
+          "fileSize": 29092,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_huawei",
+      "name": "Huawei",
+      "description": "Huawei under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconHuaweiPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.huawei",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconHuaweiOverlay.apk",
+          "fileSize": 24996,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_invisible",
+      "name": "Invisible",
+      "description": "Invisible under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconInvisiblePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.invisible",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconInvisibleOverlay.apk",
+          "fileSize": 8612,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_linedashes",
+      "name": "Line dashes",
+      "description": "Line dashes under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconLineDashesPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.linedashes",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconLineDashesOverlay.apk",
+          "fileSize": 37284,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_lineprint",
+      "name": "Line print",
+      "description": "Line print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconLinePrintPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.lineprint",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconLinePrintOverlay.apk",
+          "fileSize": 37284,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_linerings",
+      "name": "Line rings",
+      "description": "Line rings under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconLineRingsPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.linerings",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconLineRingsOverlay.apk",
+          "fileSize": 37284,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_linespiral",
+      "name": "Line spiral",
+      "description": "Line spiral under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconLineSpiralPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.linespiral",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconLineSpiralOverlay.apk",
+          "fileSize": 37284,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_linestripes",
+      "name": "Line stripes",
+      "description": "Line stripes under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconLineStripesPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.linestripes",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconLineStripesOverlay.apk",
+          "fileSize": 29092,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_lineswirl",
+      "name": "Line swirl",
+      "description": "Line swirl under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconLineSwirlPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.lineswirl",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconLineSwirlOverlay.apk",
+          "fileSize": 37284,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_linewaves",
+      "name": "Line waves",
+      "description": "Line waves under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconLineWavesPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.linewaves",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconLineWavesOverlay.apk",
+          "fileSize": 37284,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_madness",
+      "name": "Madness",
+      "description": "Madness under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconMadnessPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.madness",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconMadnessOverlay.apk",
+          "fileSize": 49572,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_miui",
+      "name": "MIUI",
+      "description": "MIUI under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconMiuiPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.miui",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconMiuiOverlay.apk",
+          "fileSize": 78244,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_neonarcgray",
+      "name": "Neon arc gray",
+      "description": "Neon arc gray under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconNeonArcGrayPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.neonarcgray",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconNeonArcGrayOverlay.apk",
+          "fileSize": 41380,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_neonarc",
+      "name": "Neon arc",
+      "description": "Neon arc under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconNeonArcPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.neonarc",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconNeonArcOverlay.apk",
+          "fileSize": 45476,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_neontriangle",
+      "name": "Neon triangle",
+      "description": "Neon triangle under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconNeonTrianglePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.neontriangle",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconNeonTriangleOverlay.apk",
+          "fileSize": 274852,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecebrook",
+      "name": "Brook",
+      "description": "Brook under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceBrookPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecebrook",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceBrookOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecechopper",
+      "name": "Chopper",
+      "description": "Chopper under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceChopperPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecechopper",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceChopperOverlay.apk",
+          "fileSize": 70052,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecefranky",
+      "name": "Franky",
+      "description": "Franky under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceFrankyPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecefranky",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceFrankyOverlay.apk",
+          "fileSize": 74148,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecehancock",
+      "name": "Boa Hancock",
+      "description": "Boa Hancock under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceHancockPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecehancock",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceHancockOverlay.apk",
+          "fileSize": 49572,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecejinbe",
+      "name": "Jinbe",
+      "description": "Jinbe under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceJinbePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecejinbe",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceJinbeOverlay.apk",
+          "fileSize": 57764,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepieceluffyblue",
+      "name": "Luffy blue",
+      "description": "Luffy blue under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceLuffyBluePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepieceluffyblue",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceLuffyBlueOverlay.apk",
+          "fileSize": 53668,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepieceluffyflame",
+      "name": "Luffy gear 5 flame",
+      "description": "Luffy gear 5 flame under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceLuffyFlamePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepieceluffyflame",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceLuffyFlameOverlay.apk",
+          "fileSize": 70052,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepieceluffygear5",
+      "name": "Luffy gear 5",
+      "description": "Luffy gear 5 under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceLuffyGear5Preview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepieceluffygear5",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceLuffyGear5Overlay.apk",
+          "fileSize": 70052,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepieceluffygrin",
+      "name": "Luffy grin",
+      "description": "Luffy grin under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceLuffyGrinPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepieceluffygrin",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceLuffyGrinOverlay.apk",
+          "fileSize": 53668,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepieceluffy",
+      "name": "Luffy",
+      "description": "Luffy under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceLuffyPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepieceluffy",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceLuffyOverlay.apk",
+          "fileSize": 57764,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepieceluffysungod",
+      "name": "Luffy sun god",
+      "description": "Luffy sun god under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceLuffySunGodPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepieceluffysungod",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceLuffySunGodOverlay.apk",
+          "fileSize": 74148,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepieceluffywave",
+      "name": "Luffy gear 5 wave",
+      "description": "Luffy gear 5 wave under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceLuffyWavePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepieceluffywave",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceLuffyWaveOverlay.apk",
+          "fileSize": 70052,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecenami",
+      "name": "Nami",
+      "description": "Nami under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceNamiPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecenami",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceNamiOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecenamismile",
+      "name": "Nami smile",
+      "description": "Nami smile under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceNamiSmilePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecenamismile",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceNamiSmileOverlay.apk",
+          "fileSize": 78244,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecerobin",
+      "name": "Robin",
+      "description": "Robin under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceRobinPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecerobin",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceRobinOverlay.apk",
+          "fileSize": 53668,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecesanji",
+      "name": "Sanji",
+      "description": "Sanji under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceSanjiPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecesanji",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceSanjiOverlay.apk",
+          "fileSize": 61860,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecethousandsunny",
+      "name": "Thousand Sunny",
+      "description": "Thousand Sunny under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceThousandSunnyPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecethousandsunny",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceThousandSunnyOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepieceusopp",
+      "name": "Usopp",
+      "description": "Usopp under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceUsoppPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepieceusopp",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceUsoppOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_onepiecezoro",
+      "name": "Zoro",
+      "description": "Zoro under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePieceZoroPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.onepiecezoro",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePieceZoroOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_oneplus2077",
+      "name": "OnePlus 2077",
+      "description": "OnePlus 2077 under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePlus2077Preview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.oneplus2077",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePlus2077Overlay.apk",
+          "fileSize": 16804,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_oneplus",
+      "name": "OnePlus",
+      "description": "OnePlus under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePlusPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.oneplus",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePlusOverlay.apk",
+          "fileSize": 41380,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_oneplusrainbow",
+      "name": "OnePlus rainbow",
+      "description": "OnePlus rainbow under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconOnePlusRainbowPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.oneplusrainbow",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconOnePlusRainbowOverlay.apk",
+          "fileSize": 16804,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_pacman",
+      "name": "Pacman",
+      "description": "Pacman under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPacmanPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.pacman",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPacmanOverlay.apk",
+          "fileSize": 78244,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_pokeballclassic",
+      "name": "Pokeball classic",
+      "description": "Pokeball classic under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPokeballClassicPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.pokeballclassic",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPokeballClassicOverlay.apk",
+          "fileSize": 29092,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_pokeball",
+      "name": "Pokeball",
+      "description": "Pokeball under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPokeballPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.pokeball",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPokeballOverlay.apk",
+          "fileSize": 49572,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_pokeballsilhouettes",
+      "name": "Pokeball silhouettes",
+      "description": "Pokeball silhouettes under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPokeballSilhouettesPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.pokeballsilhouettes",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPokeballSilhouettesOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printbold",
+      "name": "Bold print",
+      "description": "Bold print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintBoldPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printbold",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintBoldOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printframed",
+      "name": "Framed print",
+      "description": "Framed print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintFramedPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printframed",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintFramedOverlay.apk",
+          "fileSize": 33188,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printgradientdisc",
+      "name": "Gradient disc print",
+      "description": "Gradient disc print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintGradientDiscPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printgradientdisc",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintGradientDiscOverlay.apk",
+          "fileSize": 24996,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printindigo",
+      "name": "Indigo print",
+      "description": "Indigo print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintIndigoPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printindigo",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintIndigoOverlay.apk",
+          "fileSize": 41380,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printmagenta",
+      "name": "Magenta print",
+      "description": "Magenta print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintMagentaPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printmagenta",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintMagentaOverlay.apk",
+          "fileSize": 151972,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printneon",
+      "name": "Neon print",
+      "description": "Neon print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintNeonPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printneon",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintNeonOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printpinkglow",
+      "name": "Pink glow print",
+      "description": "Pink glow print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintPinkGlowPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printpinkglow",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintPinkGlowOverlay.apk",
+          "fileSize": 33188,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printpurplering",
+      "name": "Purple ring print",
+      "description": "Purple ring print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintPurpleRingPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printpurplering",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintPurpleRingOverlay.apk",
+          "fileSize": 98724,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printrainbow",
+      "name": "Rainbow print",
+      "description": "Rainbow print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintRainbowPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printrainbow",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintRainbowOverlay.apk",
+          "fileSize": 41380,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printslate",
+      "name": "Slate print",
+      "description": "Slate print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintSlatePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printslate",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintSlateOverlay.apk",
+          "fileSize": 33188,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_printteal",
+      "name": "Teal print",
+      "description": "Teal print under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconPrintTealPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.printteal",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconPrintTealOverlay.apk",
+          "fileSize": 24996,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_ricedroid",
+      "name": "Ricedroid",
+      "description": "Ricedroid under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconRicedroidPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.ricedroid",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconRicedroidOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_scratchpink",
+      "name": "Scratch pink",
+      "description": "Scratch pink under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconScratchPinkPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.scratchpink",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconScratchPinkOverlay.apk",
+          "fileSize": 29092,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_scratchred",
+      "name": "Scratch red",
+      "description": "Scratch red under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconScratchRedPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.scratchred",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconScratchRedOverlay.apk",
+          "fileSize": 33188,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_sharinganitachi",
+      "name": "Itachi sharingan",
+      "description": "Itachi sharingan under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconSharinganItachiPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.sharinganitachi",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconSharinganItachiOverlay.apk",
+          "fileSize": 29092,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_sharingansasuke",
+      "name": "Sasuke sharingan",
+      "description": "Sasuke sharingan under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconSharinganSasukePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.sharingansasuke",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconSharinganSasukeOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_shooky",
+      "name": "Shooky",
+      "description": "Shooky under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconShookyPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.shooky",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconShookyOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_spiderman",
+      "name": "Spider-Man",
+      "description": "Spider-Man under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconSpidermanPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.spiderman",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconSpidermanOverlay.apk",
+          "fileSize": 24996,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_sunset",
+      "name": "Sunset",
+      "description": "Sunset under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconSunsetPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.sunset",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconSunsetOverlay.apk",
+          "fileSize": 49572,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_vortex",
+      "name": "Vortex",
+      "description": "Vortex under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconVortexPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.vortex",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconVortexOverlay.apk",
+          "fileSize": 123300,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_watchdogscircle",
+      "name": "Watch Dogs circle",
+      "description": "Watch Dogs circle under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconWatchDogsCirclePreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.watchdogscircle",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconWatchDogsCircleOverlay.apk",
+          "fileSize": 37284,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_watchdogs",
+      "name": "Watch Dogs",
+      "description": "Watch Dogs under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconWatchDogsPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.watchdogs",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconWatchDogsOverlay.apk",
+          "fileSize": 65956,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_yield",
+      "name": "Yield",
+      "description": "Yield under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconYieldPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.yield",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconYieldOverlay.apk",
+          "fileSize": 20900,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_icon_yor",
+      "name": "Yor",
+      "description": "Yor under-display fingerprint icon",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsIconYorPreview.webp"
+      ],
+      "category": "udfps_icon",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "icon"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_icon",
+          "packageName": "android.theme.customization.udfps_icon.yor",
+          "targets": [
+            "android.theme.customization.udfps_icon"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsIconYorOverlay.apk",
+          "fileSize": 29092,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_aurora",
+      "name": "Aurora",
+      "description": "Aurora under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationAuroraPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.aurora",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationAuroraOverlay.apk",
+          "fileSize": 2640578,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_bloom",
+      "name": "Bloom",
+      "description": "Bloom under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationBloomPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.bloom",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationBloomOverlay.apk",
+          "fileSize": 3271563,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_cyber",
+      "name": "Cyber",
+      "description": "Cyber under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationCyberPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.cyber",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationCyberOverlay.apk",
+          "fileSize": 341691,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_electronic",
+      "name": "Electronic",
+      "description": "Electronic under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationElectronicPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.electronic",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationElectronicOverlay.apk",
+          "fileSize": 1550834,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_fireworks",
+      "name": "Fireworks",
+      "description": "Fireworks under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationFireworksPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.fireworks",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationFireworksOverlay.apk",
+          "fileSize": 3576338,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_magic",
+      "name": "Magic",
+      "description": "Magic under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMagicPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.magic",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMagicOverlay.apk",
+          "fileSize": 2388136,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuiaod",
+      "name": "MIUI AOD",
+      "description": "MIUI AOD under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiAodPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuiaod",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiAodOverlay.apk",
+          "fileSize": 1072139,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuiaurora",
+      "name": "Aurora (K30 Pro)",
+      "description": "Aurora (K30 Pro) under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiAuroraPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuiaurora",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiAuroraOverlay.apk",
+          "fileSize": 11587798,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuiauroraultra",
+      "name": "Aurora (Mi 10 Ultra)",
+      "description": "Aurora (Mi 10 Ultra) under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiAuroraUltraPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuiauroraultra",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiAuroraUltraOverlay.apk",
+          "fileSize": 13709591,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuidefault",
+      "name": "MIUI default",
+      "description": "MIUI default under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiDefaultPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuidefault",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiDefaultOverlay.apk",
+          "fileSize": 1104994,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuilight",
+      "name": "Light",
+      "description": "Light under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiLightPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuilight",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiLightOverlay.apk",
+          "fileSize": 1088581,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuipop",
+      "name": "Pop",
+      "description": "Pop under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiPopPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuipop",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiPopOverlay.apk",
+          "fileSize": 1009319,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuipulse",
+      "name": "Pulse",
+      "description": "Pulse under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiPulsePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuipulse",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiPulseOverlay.apk",
+          "fileSize": 2206413,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuipulsewhite",
+      "name": "Pulse (White)",
+      "description": "Pulse (White) under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiPulseWhitePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuipulsewhite",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiPulseWhiteOverlay.apk",
+          "fileSize": 1194851,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuirhythm",
+      "name": "Rhythm",
+      "description": "Rhythm under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiRhythmPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuirhythm",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiRhythmOverlay.apk",
+          "fileSize": 1616329,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_miuistarlight",
+      "name": "Starlight",
+      "description": "Starlight under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationMiuiStarlightPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.miuistarlight",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationMiuiStarlightOverlay.apk",
+          "fileSize": 15790279,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_onepluscosmos",
+      "name": "Cosmos",
+      "description": "Cosmos under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationOnePlusCosmosPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.onepluscosmos",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationOnePlusCosmosOverlay.apk",
+          "fileSize": 7098611,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_oneplusenergy",
+      "name": "Energy",
+      "description": "Energy under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationOnePlusEnergyPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.oneplusenergy",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationOnePlusEnergyOverlay.apk",
+          "fileSize": 7631178,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_oneplusmclaren",
+      "name": "McLaren",
+      "description": "McLaren under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationOnePlusMclarenPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.oneplusmclaren",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationOnePlusMclarenOverlay.apk",
+          "fileSize": 4679240,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_oneplusripple",
+      "name": "Ripple",
+      "description": "Ripple under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationOnePlusRipplePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.oneplusripple",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationOnePlusRippleOverlay.apk",
+          "fileSize": 2736371,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_oneplusscanning",
+      "name": "Scanning (Cyberpunk 2077)",
+      "description": "Scanning (Cyberpunk 2077) under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationOnePlusScanningPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.oneplusscanning",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationOnePlusScanningOverlay.apk",
+          "fileSize": 744381,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_oneplusstripe",
+      "name": "Stripe",
+      "description": "Stripe under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationOnePlusStripePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.oneplusstripe",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationOnePlusStripeOverlay.apk",
+          "fileSize": 375422,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_onepluswave",
+      "name": "Wave",
+      "description": "Wave under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationOnePlusWavePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.onepluswave",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationOnePlusWaveOverlay.apk",
+          "fileSize": 970310,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_pacman",
+      "name": "Pacman",
+      "description": "Pacman under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationPacmanPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.pacman",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationPacmanOverlay.apk",
+          "fileSize": 208646,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_pureviewdna",
+      "name": "DNA",
+      "description": "DNA under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationPureviewDnaPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.pureviewdna",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationPureviewDnaOverlay.apk",
+          "fileSize": 4525828,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_pureviewfuture",
+      "name": "Future",
+      "description": "Future under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationPureviewFuturePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.pureviewfuture",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationPureviewFutureOverlay.apk",
+          "fileSize": 11080286,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_pureviewhaloring",
+      "name": "Halo ring",
+      "description": "Halo ring under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationPureviewHaloRingPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.pureviewhaloring",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationPureviewHaloRingOverlay.apk",
+          "fileSize": 1827560,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_pureviewmolecular",
+      "name": "Molecular",
+      "description": "Molecular under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationPureviewMolecularPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.pureviewmolecular",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationPureviewMolecularOverlay.apk",
+          "fileSize": 9916392,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_rogfusion",
+      "name": "Fusion",
+      "description": "Fusion under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationRogFusionPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.rogfusion",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationRogFusionOverlay.apk",
+          "fileSize": 673512,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_rogpulsar",
+      "name": "Pulsar",
+      "description": "Pulsar under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationRogPulsarPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.rogpulsar",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationRogPulsarOverlay.apk",
+          "fileSize": 1728704,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_rogsupernova",
+      "name": "Supernova",
+      "description": "Supernova under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationRogSupernovaPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.rogsupernova",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationRogSupernovaOverlay.apk",
+          "fileSize": 4177104,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_scan",
+      "name": "Scan",
+      "description": "Scan under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationScanPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.scan",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationScanOverlay.apk",
+          "fileSize": 1312578,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_simple",
+      "name": "Simple",
+      "description": "Simple under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationSimplePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.simple",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationSimpleOverlay.apk",
+          "fileSize": 608182,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_smoke",
+      "name": "Smoke",
+      "description": "Smoke under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationSmokePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.smoke",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationSmokeOverlay.apk",
+          "fileSize": 874248,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_warp",
+      "name": "Warp",
+      "description": "Warp under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationWarpPreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.warp",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationWarpOverlay.apk",
+          "fileSize": 3028878,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "udfps_animation_wormhole",
+      "name": "Worm hole",
+      "description": "Worm hole under-display fingerprint animation",
+      "author": "crDroid",
+      "version": "16",
+      "versionCode": 36,
+      "minSdk": 36,
+      "previewImages": [
+        "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/previews/UdfpsAnimationWormHolePreview.webp"
+      ],
+      "category": "udfps_animation",
+      "tags": [
+        "udfps",
+        "fingerprint",
+        "animation"
+      ],
+      "isUnified": false,
+      "overlays": [
+        {
+          "componentId": "android.theme.customization.udfps_animation",
+          "packageName": "android.theme.customization.udfps_animation.wormhole",
+          "targets": [
+            "android.theme.customization.udfps_animation"
+          ],
+          "downloadUrl": "https://raw.githubusercontent.com/Lunaris-AOSP/AxThemeStore_themes_repository/16.2/apks/UdfpsAnimationWormHoleOverlay.apk",
+          "fileSize": 2391946,
           "enabled": true
         }
       ]
